@@ -1,0 +1,23 @@
+****************************************
+Report : area
+Design : switch_4port_synth_top
+Version: V-2023.12-SP3
+Date   : Wed Jan 14 17:23:14 2026
+****************************************
+
+Number of ports:                          672
+Number of nets:                          3273
+Number of cells:                         2619
+Number of combinational cells:           1347
+Number of sequential cells:              1272
+Number of macros/black boxes:               0
+Number of buf/inv:                        127
+Number of references:                      50
+
+Combinational area:                   3456.10
+Buf/Inv area:                          175.61
+Noncombinational area:               13789.85
+Macro/Black Box area:                    0.00
+
+Total cell area:                     17245.96
+1

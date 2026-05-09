@@ -1,0 +1,164 @@
+****************************************
+Report : net
+Design : switch_4port_synth_top
+Version: V-2023.12-SP3
+Date   : Tue Jan 20 17:03:47 2026
+****************************************
+
+Attributes
+    d - user dont_touch
+    D - derived dont_touch
+
+
+Net                 Fanout    Fanin   Pins         Attributes
+--------------------------------------------------------------------------------
+VDD                      0        0      0         
+VSS                      0        0      0         
+clk                   1182        1   1183         
+p0_data_in[0]           16        1     17         
+p0_data_in[1]           16        1     17         
+p0_data_in[2]           16        1     17         
+p0_data_in[3]           16        1     17         
+p0_data_in[4]           16        1     17         
+p0_data_in[5]           16        1     17         
+p0_data_in[6]           16        1     17         
+p0_data_in[7]           16        1     17         
+p0_data_out[0]           1        1      2         
+p0_data_out[1]           1        1      2         
+p0_data_out[2]           1        1      2         
+p0_data_out[3]           1        1      2         
+p0_data_out[4]           1        1      2         
+p0_data_out[5]           1        1      2         
+p0_data_out[6]           1        1      2         
+p0_data_out[7]           1        1      2         
+p0_source_in[0]         16        1     17         
+p0_source_in[1]         16        1     17         
+p0_source_in[2]         16        1     17         
+p0_source_in[3]         16        1     17         
+p0_source_out[0]         1        1      2         
+p0_source_out[1]         1        1      2         
+p0_source_out[2]         1        1      2         
+p0_source_out[3]         1        1      2         
+p0_target_in[0]         16        1     17         
+p0_target_in[1]         16        1     17         
+p0_target_in[2]         16        1     17         
+p0_target_in[3]         16        1     17         
+p0_target_out[0]         1        1      2         
+p0_target_out[1]         1        1      2         
+p0_target_out[2]         1        1      2         
+p0_target_out[3]         1        1      2         
+p0_valid_in              1        1      2         
+p0_valid_out             1        1      2         
+p1_data_in[0]           16        1     17         
+p1_data_in[1]           16        1     17         
+p1_data_in[2]           16        1     17         
+p1_data_in[3]           16        1     17         
+p1_data_in[4]           16        1     17         
+p1_data_in[5]           16        1     17         
+p1_data_in[6]           16        1     17         
+p1_data_in[7]           16        1     17         
+p1_data_out[0]           1        1      2         
+p1_data_out[1]           1        1      2         
+p1_data_out[2]           1        1      2         
+p1_data_out[3]           1        1      2         
+p1_data_out[4]           1        1      2         
+p1_data_out[5]           1        1      2         
+p1_data_out[6]           1        1      2         
+p1_data_out[7]           1        1      2         
+p1_source_in[0]         16        1     17         
+p1_source_in[1]         16        1     17         
+p1_source_in[2]         16        1     17         
+p1_source_in[3]         16        1     17         
+p1_source_out[0]         1        1      2         
+p1_source_out[1]         1        1      2         
+p1_source_out[2]         1        1      2         
+p1_source_out[3]         1        1      2         
+p1_target_in[0]         16        1     17         
+p1_target_in[1]         16        1     17         
+p1_target_in[2]         16        1     17         
+p1_target_in[3]         16        1     17         
+p1_target_out[0]         1        1      2         
+p1_target_out[1]         1        1      2         
+p1_target_out[2]         1        1      2         
+p1_target_out[3]         1        1      2         
+p1_valid_in              1        1      2         
+p1_valid_out             1        1      2         
+p2_data_in[0]           16        1     17         
+p2_data_in[1]           16        1     17         
+p2_data_in[2]           16        1     17         
+p2_data_in[3]           16        1     17         
+p2_data_in[4]           16        1     17         
+p2_data_in[5]           16        1     17         
+p2_data_in[6]           16        1     17         
+p2_data_in[7]           16        1     17         
+p2_data_out[0]           1        1      2         
+p2_data_out[1]           1        1      2         
+p2_data_out[2]           1        1      2         
+p2_data_out[3]           1        1      2         
+p2_data_out[4]           1        1      2         
+p2_data_out[5]           1        1      2         
+p2_data_out[6]           1        1      2         
+p2_data_out[7]           1        1      2         
+p2_source_in[0]         16        1     17         
+p2_source_in[1]         16        1     17         
+p2_source_in[2]         16        1     17         
+p2_source_in[3]         16        1     17         
+p2_source_out[0]         1        1      2         
+p2_source_out[1]         1        1      2         
+p2_source_out[2]         1        1      2         
+p2_source_out[3]         1        1      2         
+p2_target_in[0]         16        1     17         
+p2_target_in[1]         16        1     17         
+p2_target_in[2]         16        1     17         
+p2_target_in[3]         16        1     17         
+p2_target_out[0]         1        1      2         
+p2_target_out[1]         1        1      2         
+p2_target_out[2]         1        1      2         
+p2_target_out[3]         1        1      2         
+p2_valid_in              1        1      2         
+p2_valid_out             1        1      2         
+p3_data_in[0]           16        1     17         
+p3_data_in[1]           16        1     17         
+p3_data_in[2]           16        1     17         
+p3_data_in[3]           16        1     17         
+p3_data_in[4]           16        1     17         
+p3_data_in[5]           16        1     17         
+p3_data_in[6]           16        1     17         
+p3_data_in[7]           16        1     17         
+p3_data_out[0]           1        1      2         
+p3_data_out[1]           1        1      2         
+p3_data_out[2]           1        1      2         
+p3_data_out[3]           1        1      2         
+p3_data_out[4]           1        1      2         
+p3_data_out[5]           1        1      2         
+p3_data_out[6]           1        1      2         
+p3_data_out[7]           1        1      2         
+p3_source_in[0]         16        1     17         
+p3_source_in[1]         16        1     17         
+p3_source_in[2]         16        1     17         
+p3_source_in[3]         16        1     17         
+p3_source_out[0]         1        1      2         
+p3_source_out[1]         1        1      2         
+p3_source_out[2]         1        1      2         
+p3_source_out[3]         1        1      2         
+p3_target_in[0]         16        1     17         
+p3_target_in[1]         16        1     17         
+p3_target_in[2]         16        1     17         
+p3_target_in[3]         16        1     17         
+p3_target_out[0]         1        1      2         
+p3_target_out[1]         1        1      2         
+p3_target_out[2]         1        1      2         
+p3_target_out[3]         1        1      2         
+p3_valid_in              1        1      2         
+p3_valid_out             1        1      2         
+rst_n                   37        1     38         
+
+Attributes
+    d - user dont_touch
+    D - derived dont_touch
+
+--------------------------------------------------------------------------------
+Total 140 nets        2315      138   2453
+Maximum               1182        1   1183
+Average              16.54     0.99   17.52
+1

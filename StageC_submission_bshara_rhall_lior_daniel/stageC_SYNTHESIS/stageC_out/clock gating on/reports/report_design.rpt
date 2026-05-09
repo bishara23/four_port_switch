@@ -1,0 +1,75 @@
+****************************************
+Report : design
+Design : switch_4port_synth_top
+Version: V-2023.12-SP3
+Date   : Wed Jan 14 17:23:14 2026
+****************************************
+
+Total number of std cells in library : 863
+Total number of dont_use lib cells   : 26
+Total number of dont_touch lib cells : 26
+Total number of buffers              : 33
+Total number of inverters            : 45
+Total number of flip-flops           : 318
+Total number of latches              : 36
+Total number of ICGs                 : 36
+
+Cell Instance Type  Count         Area
+--------------------------------------
+TOTAL LEAF CELLS     2619    17245.958
+unit                 2619    17245.958
+Standard cells       2619    17245.958
+unit                 2619    17245.958
+Hard macro cells        0        0.000
+unit                 2619    17245.958
+Soft macro cells        0        0.000
+unit                 2619    17245.958
+Always on cells         0        0.000
+unit                 2619    17245.958
+Physical only           0        0.000
+unit                 2619    17245.958
+Fixed cells             0        0.000
+unit                 2619    17245.958
+Moveable cells       2619    17245.958
+unit                 2619    17245.958
+Placed cells         2619    17245.958
+unit                 2619    17245.958
+Sequential           1272    13789.853
+unit                 2619    17245.958
+Buffer/inverter       127      175.614
+unit                 2619    17245.958
+ICG cells              90      526.078
+unit                 2619    17245.958
+
+Logic Hierarchies                    : 13
+Design Masters count                 : 50
+Total Flat nets count                : 2749
+Total FloatingNets count             : 0
+Total no of Ports                    : 140
+Number of Master Clocks in design    : 1
+Number of Generated Clocks in design : 0
+Number of Path Groups in design      : 7 (1 of them Non Default)
+Number of Scan Chains in design      : 0
+List of Modes                        : FUNC
+List of Corners                      : Fast, Slow
+List of Scenarios                    : FUNC_Fast, FUNC_Slow
+
+Core Area                            : 24368.089
+Chip Area                            : 25632.921
+Total Site Row Area                  : 24368.089
+Number of Blockages                  : 0
+Total area of Blockages              : 0.000
+Number of Power Domains              : 1
+Number of Voltage Areas              : 1
+Number of Group Bounds               : 0
+Number of Exclusive MoveBounds       : 0
+Number of Hard or Soft MoveBounds    : 0
+Number of Multibit Registers         : 0
+Number of Multibit LS/ISO Cells      : 0
+Number of Top Level RP Groups        : 0
+Number of Tech Layers                : 71 (61 of them have unknown routing dir.)
+
+Total wire length                    : 0.00 micron
+Total number of wires                : 0
+Total number of contacts             : 0
+1

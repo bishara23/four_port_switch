@@ -1,0 +1,16 @@
++incdir+.
+
+# SAED32 std-cell Verilog models
+-v /data/synopsys/lib/SAED32_EDK/lib/stdcell_hvt/verilog/saed32nm_hvt.v
+-v /data/synopsys/lib/SAED32_EDK/lib/stdcell_lvt/verilog/saed32nm_lvt.v
+-v /data/synopsys/lib/SAED32_EDK/lib/stdcell_rvt/verilog/saed32nm.v
+
+
+timescale.sv
+packet_pkg.sv
+
+port_if.sv
+switch_4port_synth_top_cg_on_gate.v
+gls_io_checks_bind.sv
+switch_test.sv
+

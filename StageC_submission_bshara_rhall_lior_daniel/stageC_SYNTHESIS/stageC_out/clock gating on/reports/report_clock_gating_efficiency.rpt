@@ -1,0 +1,32 @@
+Information: Propagated activity on scenario FUNC_Fast identical to that on FUNC_Slow (POW-006)
+
+************************************************************************************
+Report             : clock_gating_efficiency
+Purpose            : Report Clock Gating Efficiency
+Type of Clock Gates: clock-gating (all types)
+Design             : switch_4port_synth_top
+Version            : V-2023.12-SP3
+Date               : Wed Jan 14 17:23:15 2026
+************************************************************************************
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+Driver pin [clk] 
+  + Related Clocks                      :      clk
+  + Driver pin Toggle Rate              :       0.20 
+  + Number of Registers                 :       1182 
+  + Cumulative Register Bitwidth        :       1182 
+  + Number of Clock Gates               :         90 
+  + Number of Evaluated Clock Gates     :         90      (100.00%) 
+  + Average Register Gating Efficiency  :      89.48% 
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+Toggle Savings                     | Number of  % of       Cumulative % | Bitwidth  % of      Cumulative %  
+Distribution                       | Registers  Registers  of Registers |           BitWidth  of BitWidth    
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+00.00% - 20.00%                    | 0          0.00%      0.00%        | 0         0.00%     0.00%       
+20.00% - 40.00%                    | 0          0.00%      0.00%        | 0         0.00%     0.00%       
+40.00% - 60.00%                    | 0          0.00%      0.00%        | 0         0.00%     0.00%       
+60.00% - 80.00%                    | 0          0.00%      0.00%        | 0         0.00%     0.00%       
+80.00% - 100.00%                   | 1112       94.08%     94.08%       | 1112      94.08%    94.08%      
+Ungated registers                  | 70         5.92%      100.00%      | 70        5.92%     100.00%       
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+

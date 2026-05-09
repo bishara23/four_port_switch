@@ -1,0 +1,15 @@
+****************************************
+Report : Reference Library Report
+Library: switch_cg_on.dlib
+Version: V-2023.12-SP3
+Date   : Wed Jan 14 17:21:31 2026
+****************************************
+
+    Name        Path                                                              Location
+    --------------------------------------------------------------------------------------
+*+  saed32hvt_c /tech/synopsys/lib/SAED32_EDK/lib/stdcell_hvt/ndm/saed32hvt_c.ndm /tech/synopsys/lib/SAED32_EDK/lib/stdcell_hvt/ndm/saed32hvt_c.ndm
+*+  saed32lvt_c /tech/synopsys/lib/SAED32_EDK/lib/stdcell_lvt/ndm/saed32lvt_c.ndm /tech/synopsys/lib/SAED32_EDK/lib/stdcell_lvt/ndm/saed32lvt_c.ndm
+*+  saed32rvt_c /tech/synopsys/lib/SAED32_EDK/lib/stdcell_rvt/ndm/saed32rvt_c.ndm /tech/synopsys/lib/SAED32_EDK/lib/stdcell_rvt/ndm/saed32rvt_c.ndm
+    "*" = Library currently open
+    "+" = Library has technology information
+1

@@ -1,0 +1,361 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 10
+        -report_by design
+Design : switch_4port_synth_top
+Version: V-2023.12-SP3
+Date   : Wed Jan 14 17:23:15 2026
+****************************************
+
+  Startpoint: dut/GEN_IN_FIFO[1].u_in_fifo/count_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/GEN_IN_FIFO[1].u_in_fifo/count_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Mode: FUNC
+  Corner: Fast
+  Scenario: FUNC_Fast
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  dut/GEN_IN_FIFO[1].u_in_fifo/count_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  dut/GEN_IN_FIFO[1].u_in_fifo/count_reg[0]/QN (SDFFARX1_HVT)
+                                                   0.08      0.08 r
+  dut/GEN_IN_FIFO[1].u_in_fifo/count_reg[0]/D (SDFFARX1_HVT)
+                                                   0.00      0.08 r
+  data arrival time                                          0.08
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  dut/GEN_IN_FIFO[1].u_in_fifo/count_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  library hold time                               -0.03     -0.03
+  data required time                                        -0.03
+  ------------------------------------------------------------------------
+  data required time                                        -0.03
+  data arrival time                                         -0.08
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.11
+
+
+
+  Startpoint: dut/GEN_IN_FIFO[0].u_in_fifo/count_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/GEN_IN_FIFO[0].u_in_fifo/count_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Mode: FUNC
+  Corner: Fast
+  Scenario: FUNC_Fast
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  dut/GEN_IN_FIFO[0].u_in_fifo/count_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  dut/GEN_IN_FIFO[0].u_in_fifo/count_reg[0]/QN (SDFFARX1_HVT)
+                                                   0.08      0.08 r
+  dut/GEN_IN_FIFO[0].u_in_fifo/count_reg[0]/D (SDFFARX1_HVT)
+                                                   0.00      0.08 r
+  data arrival time                                          0.08
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  dut/GEN_IN_FIFO[0].u_in_fifo/count_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  library hold time                               -0.03     -0.03
+  data required time                                        -0.03
+  ------------------------------------------------------------------------
+  data required time                                        -0.03
+  data arrival time                                         -0.08
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.11
+
+
+
+  Startpoint: dut/GEN_IN_FIFO[2].u_in_fifo/count_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/GEN_IN_FIFO[2].u_in_fifo/count_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Mode: FUNC
+  Corner: Fast
+  Scenario: FUNC_Fast
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  dut/GEN_IN_FIFO[2].u_in_fifo/count_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  dut/GEN_IN_FIFO[2].u_in_fifo/count_reg[0]/QN (SDFFARX1_HVT)
+                                                   0.08      0.08 r
+  dut/GEN_IN_FIFO[2].u_in_fifo/count_reg[0]/D (SDFFARX1_HVT)
+                                                   0.00      0.08 r
+  data arrival time                                          0.08
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  dut/GEN_IN_FIFO[2].u_in_fifo/count_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  library hold time                               -0.03     -0.03
+  data required time                                        -0.03
+  ------------------------------------------------------------------------
+  data required time                                        -0.03
+  data arrival time                                         -0.08
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.11
+
+
+
+  Startpoint: dut/GEN_IN_FIFO[3].u_in_fifo/count_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/GEN_IN_FIFO[3].u_in_fifo/count_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Mode: FUNC
+  Corner: Fast
+  Scenario: FUNC_Fast
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  dut/GEN_IN_FIFO[3].u_in_fifo/count_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  dut/GEN_IN_FIFO[3].u_in_fifo/count_reg[0]/QN (SDFFARX1_HVT)
+                                                   0.08      0.08 r
+  dut/GEN_IN_FIFO[3].u_in_fifo/count_reg[0]/D (SDFFARX1_HVT)
+                                                   0.00      0.08 r
+  data arrival time                                          0.08
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  dut/GEN_IN_FIFO[3].u_in_fifo/count_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  library hold time                               -0.03     -0.03
+  data required time                                        -0.03
+  ------------------------------------------------------------------------
+  data required time                                        -0.03
+  data arrival time                                         -0.08
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.11
+
+
+
+  Startpoint: dut/GEN_IN_FIFO[1].u_in_fifo/wr_ptr_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/GEN_IN_FIFO[1].u_in_fifo/wr_ptr_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Mode: FUNC
+  Corner: Fast
+  Scenario: FUNC_Fast
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  dut/GEN_IN_FIFO[1].u_in_fifo/wr_ptr_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  dut/GEN_IN_FIFO[1].u_in_fifo/wr_ptr_reg[0]/QN (SDFFARX1_HVT)
+                                                   0.09      0.09 r
+  dut/GEN_IN_FIFO[1].u_in_fifo/wr_ptr_reg[0]/D (SDFFARX1_HVT)
+                                                   0.00      0.09 r
+  data arrival time                                          0.09
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  dut/GEN_IN_FIFO[1].u_in_fifo/wr_ptr_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  library hold time                               -0.03     -0.03
+  data required time                                        -0.03
+  ------------------------------------------------------------------------
+  data required time                                        -0.03
+  data arrival time                                         -0.09
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.12
+
+
+
+  Startpoint: dut/GEN_IN_FIFO[2].u_in_fifo/wr_ptr_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/GEN_IN_FIFO[2].u_in_fifo/wr_ptr_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Mode: FUNC
+  Corner: Fast
+  Scenario: FUNC_Fast
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  dut/GEN_IN_FIFO[2].u_in_fifo/wr_ptr_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  dut/GEN_IN_FIFO[2].u_in_fifo/wr_ptr_reg[0]/QN (SDFFARX1_HVT)
+                                                   0.09      0.09 r
+  dut/GEN_IN_FIFO[2].u_in_fifo/wr_ptr_reg[0]/D (SDFFARX1_HVT)
+                                                   0.00      0.09 r
+  data arrival time                                          0.09
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  dut/GEN_IN_FIFO[2].u_in_fifo/wr_ptr_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  library hold time                               -0.03     -0.03
+  data required time                                        -0.03
+  ------------------------------------------------------------------------
+  data required time                                        -0.03
+  data arrival time                                         -0.09
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.12
+
+
+
+  Startpoint: dut/GEN_IN_FIFO[2].u_in_fifo/rd_ptr_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/GEN_IN_FIFO[2].u_in_fifo/rd_ptr_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Mode: FUNC
+  Corner: Fast
+  Scenario: FUNC_Fast
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  dut/GEN_IN_FIFO[2].u_in_fifo/rd_ptr_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  dut/GEN_IN_FIFO[2].u_in_fifo/rd_ptr_reg[0]/QN (SDFFARX1_HVT)
+                                                   0.09      0.09 r
+  dut/GEN_IN_FIFO[2].u_in_fifo/rd_ptr_reg[0]/D (SDFFARX1_HVT)
+                                                   0.00      0.09 r
+  data arrival time                                          0.09
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  dut/GEN_IN_FIFO[2].u_in_fifo/rd_ptr_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  library hold time                               -0.03     -0.03
+  data required time                                        -0.03
+  ------------------------------------------------------------------------
+  data required time                                        -0.03
+  data arrival time                                         -0.09
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.12
+
+
+
+  Startpoint: dut/GEN_IN_FIFO[1].u_in_fifo/rd_ptr_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/GEN_IN_FIFO[1].u_in_fifo/rd_ptr_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Mode: FUNC
+  Corner: Fast
+  Scenario: FUNC_Fast
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  dut/GEN_IN_FIFO[1].u_in_fifo/rd_ptr_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  dut/GEN_IN_FIFO[1].u_in_fifo/rd_ptr_reg[0]/QN (SDFFARX1_HVT)
+                                                   0.09      0.09 r
+  dut/GEN_IN_FIFO[1].u_in_fifo/rd_ptr_reg[0]/D (SDFFARX1_HVT)
+                                                   0.00      0.09 r
+  data arrival time                                          0.09
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  dut/GEN_IN_FIFO[1].u_in_fifo/rd_ptr_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  library hold time                               -0.03     -0.03
+  data required time                                        -0.03
+  ------------------------------------------------------------------------
+  data required time                                        -0.03
+  data arrival time                                         -0.09
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.12
+
+
+
+  Startpoint: dut/GEN_IN_FIFO[0].u_in_fifo/rd_ptr_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/GEN_IN_FIFO[0].u_in_fifo/rd_ptr_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Mode: FUNC
+  Corner: Fast
+  Scenario: FUNC_Fast
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  dut/GEN_IN_FIFO[0].u_in_fifo/rd_ptr_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  dut/GEN_IN_FIFO[0].u_in_fifo/rd_ptr_reg[0]/QN (SDFFARX1_HVT)
+                                                   0.09      0.09 r
+  dut/GEN_IN_FIFO[0].u_in_fifo/rd_ptr_reg[0]/D (SDFFARX1_HVT)
+                                                   0.00      0.09 r
+  data arrival time                                          0.09
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  dut/GEN_IN_FIFO[0].u_in_fifo/rd_ptr_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  library hold time                               -0.03     -0.03
+  data required time                                        -0.03
+  ------------------------------------------------------------------------
+  data required time                                        -0.03
+  data arrival time                                         -0.09
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.12
+
+
+
+  Startpoint: dut/GEN_IN_FIFO[0].u_in_fifo/wr_ptr_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dut/GEN_IN_FIFO[0].u_in_fifo/wr_ptr_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Mode: FUNC
+  Corner: Fast
+  Scenario: FUNC_Fast
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  dut/GEN_IN_FIFO[0].u_in_fifo/wr_ptr_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  dut/GEN_IN_FIFO[0].u_in_fifo/wr_ptr_reg[0]/QN (SDFFARX1_HVT)
+                                                   0.09      0.09 r
+  dut/GEN_IN_FIFO[0].u_in_fifo/wr_ptr_reg[0]/D (SDFFARX1_HVT)
+                                                   0.00      0.09 r
+  data arrival time                                          0.09
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  dut/GEN_IN_FIFO[0].u_in_fifo/wr_ptr_reg[0]/CLK (SDFFARX1_HVT)
+                                                   0.00      0.00 r
+  library hold time                               -0.03     -0.03
+  data required time                                        -0.03
+  ------------------------------------------------------------------------
+  data required time                                        -0.03
+  data arrival time                                         -0.09
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.12
+
+
+1
